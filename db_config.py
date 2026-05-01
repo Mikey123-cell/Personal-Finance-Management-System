@@ -1,6 +1,3 @@
-# Database connection settings
-# Change password here if your MySQL root password is different
-
 DB_CONFIG = {
     'host':     'localhost',
     'user':     'pfms_app',
